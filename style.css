@@ -1,0 +1,273 @@
+/*************** Reset *******************/
+* {
+  margin: 0rem;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*************** Fonts *******************/
+
+@font-face {
+  font-family: "Bagelfatone";
+  src: url(fonts/bagelfatone-regular-webfont.woff), url(fonts/bagelfatone-regular-webfont.woff2);
+
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  font-family: "Heebo", Arial, sans-serif;
+  margin: 0;
+  background-color: #f5d0db;
+}
+
+/*************** Farver ********************/
+.color1 {
+  color: #efbcd0;
+}
+.color2 {
+  color: #430a7b;
+}
+.color3 {
+  color: #ff4c94;
+}
+/*************** Header ********************/
+header {
+  margin-top: auto;
+  padding: 40px;
+  position: sticky;
+  box-shadow: 0 10px 10px;
+  align-items: center;
+  color: #efbcd0;
+}
+
+.menu {
+  font-size: x-large;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande", "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  text-decoration: none;
+  list-style: none;
+  margin: 2px;
+  padding: 2px;
+}
+.box {
+  width: 400px;
+  background-color: #fff;
+  padding: 10px 20px 20px;
+}
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+  }
+}
+
+/*************** Main ********************/
+main {
+  padding: 2rem;
+  margin: 2rem auto;
+  background-color: #fff0f5;
+  border-radius: 10px;
+  max-width: 1000px;
+  min-width: 320px;
+}
+
+/*************** Overskrifter **************/
+
+h1 {
+  font-family: "Bagelfatone", serif;
+  font-weight: 700;
+  color: #430a7b;
+  margin-block: 2rem;
+  font-size: 3.7rem;
+  line-height: 400;
+  letter-spacing: 3px;
+  line-height: 1.1;
+  background: linear-gradient(135deg, #ffe7ee, #ffe7ee);
+  padding: 1.5rem 1.5rem;
+  border-radius: 14px;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  @media (min-width: 748px) {
+    font-size: 5rem;
+    padding: 1rem 1rem;
+    margin-block: 1fr;
+  }
+}
+h2 {
+  color: #ff4c94;
+  font-size: 1.5rem;
+  font-weight: 800;
+
+  margin: 1.8rem 0 1.2rem;
+  background: linear-gradient(135deg, #ffe7ee, #ffe7ee);
+  padding: 1rem 1.5rem;
+  border-radius: 14px;
+  width: 100%;
+  @media (min-width: 748px) {
+    background: linear-gradient(135deg, #ffe7ee, #ffe7ee);
+    font-size: 2.5rem;
+    margin: 10rem 0 rem;
+    padding: 1rem 1rem;
+  }
+}
+
+h3 {
+  color: #101084;
+  margin-block: 0.6rem;
+}
+
+/*************** Tekst ********************/
+p {
+  color: #2e003e;
+  margin-bottom: 2rem;
+  letter-spacing: 0.01em;
+  line-height: 1.7;
+}
+
+/*************** Links ********************/
+
+a {
+  margin-block: 50rem;
+
+  color: #430a7b;
+  font-size: 16px;
+  text-decoration: none;
+  background: #ffe7ee;
+  padding-block: 0.4rem;
+  padding-inline: 2rem;
+
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+/*************** Billeder ********************/
+img {
+  padding-inline: 1rem;
+}
+.imgkomponenter {
+  padding-top: auto;
+}
+.imgkomponentertop {
+  padding-bottom: 10rem;
+}
+.imgmincomputer {
+  padding-top: 2rem;
+}
+.tabletbillede {
+  padding: 0px 50px 0px 50px;
+  margin: 2rem 5rem 1rem 0rem;
+}
+.macbillede {
+  margin: 2rem 0rem 1rem 0rem;
+}
+.windowsbillede {
+  margin-top: 30px;
+}
+
+.forsidebillede {
+  margin-block: 3.5rem;
+  width: 50;
+
+  @media (min-width: 1000px) {
+    float: right;
+    width: 200%;
+    margin-block: 1rem;
+  }
+}
+
+.forsidehund {
+  max-width: 100%;
+  margin: 15px 0;
+  align-self: stretch;
+  object-fit: cover;
+}
+
+/*************** Overskrifter ************/
+.overskriftmincomputer,
+.overskriftkomponenter,
+.overskriftgalleri {
+  font-size: 3.1rem;
+  margin-block: 2rem;
+  font-weight: 700;
+  @media (min-width: 1000px) {
+    font-size: 3rem;
+    margin-block: 2rem;
+  }
+}
+.overskriftoperativsystemer {
+  font-size: 2.3rem;
+  margin-block: 2rem;
+  font-weight: 700;
+}
+.h2windows {
+  order: -1;
+  @media (min-width: 1000px) {
+    font-size: 2rem;
+  }
+}
+.h2tabletsogmobiler {
+  @media (min-width: 1000px) {
+    font-size: 2rem;
+  }
+}
+.h2køling {
+  @media (min-width: 1000px) {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+.h2motherboard {
+  @media (min-width: 1000px) {
+    padding-top: 0.5rem;
+    padding-bottom: 3rem;
+  }
+}
+
+  /*************** Bokse ********************/
+
+  .stat-boks {
+    color: #430a7b;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.6rem;
+    padding: 1.6rem;
+    background: #ffe7ee;
+    border-radius: 16px;
+    margin-bottom: 3rem;
+  }
+
+  .stat {
+    background: #ffe7ee;
+    padding: 1.3rem;
+    border-radius: 12px;
+    font-weight: 600;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  /*************** Footer ********************/
+  footer {
+    padding-left: 5rem;
+    padding-block: 4rem;
+  }
+
+  /*************** Liste / dl ********************/
+  dl {
+    color: #101084;
+    letter-spacing: 0.02em;
+  }
+
+  dl dd {
+    margin-bottom: 10px;
+  }
+}

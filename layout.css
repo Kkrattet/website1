@@ -1,0 +1,146 @@
+/* ************ Mobil **************** */
+.grid_1-1 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+/************** Desktop ***************/
+@media (min-width: 1000px) {
+  /* ************ Forside  ************* */
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .dl.grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .forsidehund {
+    order: -1;
+    grid-row: 1 / span 2;
+    align-self: auto;
+  }
+  /* ************ Min computer  ************* */
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  /* ************ Operativsystemer  ************* */
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+  }
+  /* ************ Komponenter  ************* */
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: #ffe7ee;
+    padding: 15px;
+    border-radius: 14px;
+  }
+  @media (min-width: 1000px) {
+    .grid_1-1-1 {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+  }
+  .flex_col img {
+    border-radius: 10px;
+  }
+  .flex_col > :last-child {
+    margin-top: auto;
+  }
+
+  /* ************ Galleri  ************* */
+
+  .grid_1-1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  .grid_1-1-1-1 img {
+    width: 100%;
+    align-self: stretch;
+    object-fit: cover;
+    gap: 10px;
+  }
+  .h1h2p-galleri {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+  }
+
+  @media (min-width: 700px) {
+    .grid_1-1-1-1 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 200px;
+      gap: 20px;
+    }
+
+    .order {
+      order: -1;
+    }
+    .p-maxwidth {
+      max-width: 65ich;
+    }
+
+    .imgapple {
+      padding: 0;
+      grid-column: 1 / 3;
+      grid-row: 1 / 3;
+    }
+    .imgcode {
+      padding: 0;
+      grid-column: 3 / 5;
+      grid-row: 2 / 3;
+    }
+    .imgdesktop {
+      padding: 0;
+      grid-column: 3 / 4;
+      grid-row: 1 / 2;
+    }
+    .imgchip {
+      padding: 0;
+      grid-column: 4 / 5;
+      grid-row: 1 / 2;
+    }
+    .imgkeyboard {
+      padding: 0;
+      grid-column: 2 / 5;
+      grid-row: 3 / 4;
+    }
+    .imgmacbook {
+      padding: 0;
+      grid-column: 1 / 2;
+      grid-row: 3 / 4;
+    }
+  }
+}
